@@ -1,0 +1,28 @@
+
+subsecretarias = [
+    'Todas',
+    'Oficina de la secretaria',
+    'Secretaria tecnica',
+    'Subsecretaría de Protección Social y Oportunidades',
+    'Dirección de Protección y Desarrollo Humano',
+    'Dirección de Infraestructura Social',
+    'Coordinación General de la Estratégia Ruta de Protección Social para la Atencion de la Pobreza',
+    'Subsecretaria de Prevencion y Seguridad Humana',
+    'Dirección de Seguridad Humana',
+    'Centro de Atencion para Adolescentes CAIPA',
+    'Dirección de Prevencion Social',
+    'Subsecretaria de Desarrollo Comunitario Integral',
+    'Dirección de Centros Comunitarios',
+    'Subsecretaría de Diversidad e Inclusión Social ',
+    'Dirección para la no Discriminacion e Igualdad',
+    'Dirección para la Primera Infancia',
+    'Subsecretaría de Vinculación y Alianzas Estratégicas',
+    'Dirección de Vinculación',
+    'Dirección de Alianzas Estrategicas',
+    'Secretaría Tecnica',
+    'Direccion Administrativa Talento y Cultura',
+    'Dirección Jurídica',
+    'Dirección de Comunicación Social',
+    'Dirección de Planeación, Evaluación e Innovación',
+    'Dirección de Comunicación Social: Logística de Eventos Especiales'
+    ]
