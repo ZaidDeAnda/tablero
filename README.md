@@ -88,6 +88,15 @@ En caso de usar conexión con SQL Server, también puede ser necesario instalar 
 pip install pyodbc
 ```
 
+IMPORTANTE: para funcionar, este archivo necesita un ´config.yml´ que con la estructura:
+
+´´´yaml
+db_mongo:
+  user: 
+  password: 
+  cluster: 
+´´´
+
 ## Ejecución
 
 Para correr la aplicación localmente:
